@@ -7,4 +7,7 @@ The following link contains the complete datasheet from e-media for the Audio co
 # DAC datasheet
 The following link contains the complete datasheet from Cirrus Logic for the DAC being considered for this project
 [WM8524CGEDT/R](https://d3uzseaevmutz1.cloudfront.net/pubs/proDatasheet/WM8524_v4.1.pdf)
+an alternative from TI that supports a higher sample rate is:
+https://www.digikey.ca/en/products/detail/texas-instruments/PCM5101APWR/3775432
+
 
