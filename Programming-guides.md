@@ -13,4 +13,6 @@ Xmos USB audio lib application note: https://www.xmos.com/develop/xcore-200/
 
 application note number AN000246 link: https://github.com/xmos/lib_xua/tree/develop/examples/AN00246_xua_example
 
-XUF208-256-TQ64 digikey https://www.digikey.ca/en/products/detail/xmos/XUF208-256-TQ64-C10A/13534922
+Potential Chip for DSP&USB XUF208-256-TQ64 
+digikey https://www.digikey.ca/en/products/detail/xmos/XUF208-256-TQ64-C10A/13534922
+datasheet https://www.xmos.com/download/XUF208-256-TQ64-Datasheet(1_17).pdf
